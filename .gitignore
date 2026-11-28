@@ -1,0 +1,23 @@
+# Local development and editor state
+.DS_Store
+.venv/
+venv/
+.idea/
+.vscode/
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.codex-finalizer/
+
+# Intermediate build products and visual QA renders
+deliverables/.build/
+
+# Superseded or duplicate deliverables; keep the final versions below
+data/BBQ_Additional_Data_EDA.ipynb
+deliverables/BBQ_Forecasting_Presentation_Complete.pptx
+deliverables/BBQ_Forecasting_Presentation_v2.pptx
+deliverables/BBQ_Forecasting_Presenter_Script.docx
+deliverables/BBQ_Forecasting_Presenter_Script_Complete.docx
+deliverables/BBQ_Forecasting_Report.docx
+deliverables/BBQ_Project_Team_Briefing.docx
+deliverables/assets/grill_cover.png

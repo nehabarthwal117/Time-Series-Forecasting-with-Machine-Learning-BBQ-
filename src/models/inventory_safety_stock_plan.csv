@@ -1,0 +1,5 @@
+Service Level,Z-Factor,Lead Time (Days),Lead Time Demand,Safety Stock Buffer,Reorder Point (ROP),Recommended Warehouse Order
+90%,1.282,5,382.0,2718.0,3100.0,5167.0
+95%,1.645,5,382.0,3489.0,3871.0,5938.0
+98%,2.054,5,382.0,4356.0,4738.0,6805.0
+99%,2.326,5,382.0,4934.0,5316.0,7383.0

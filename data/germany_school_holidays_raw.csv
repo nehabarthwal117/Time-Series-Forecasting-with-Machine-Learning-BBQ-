@@ -1,0 +1,626 @@
+start,end,year,state,holiday,source,holiday_type
+2020-10-05,2020-10-17,2020,HE,herbst,holidAPI,autumn
+2020-10-05,2020-10-16,2020,HH,herbst,holidAPI,autumn
+2020-10-05,2020-10-10,2020,MV,herbst,holidAPI,autumn
+2020-10-05,2020-10-17,2020,SH,herbst,holidAPI,autumn
+2020-10-12,2020-10-24,2020,BB,herbst,holidAPI,autumn
+2020-10-12,2020-10-24,2020,BE,herbst,holidAPI,autumn
+2020-10-12,2020-10-24,2020,HB,herbst,holidAPI,autumn
+2020-10-12,2020-10-23,2020,NI,herbst,holidAPI,autumn
+2020-10-12,2020-10-24,2020,NW,herbst,holidAPI,autumn
+2020-10-12,2020-10-23,2020,RP,herbst,holidAPI,autumn
+2020-10-12,2020-10-23,2020,SL,herbst,holidAPI,autumn
+2020-10-17,2020-10-30,2020,TH,herbst,holidAPI,autumn
+2020-10-19,2020-10-31,2020,SN,herbst,holidAPI,autumn
+2020-10-19,2020-10-24,2020,ST,herbst,holidAPI,autumn
+2020-10-23,2021-01-02,2020,TH,weihnachten,holidAPI,christmas
+2020-10-26,2020-10-31,2020,BW,herbst,holidAPI,autumn
+2020-10-31,2020-11-06,2020,BY,herbst,holidAPI,autumn
+2020-11-02,2020-11-03,2020,MV,herbst,holidAPI,autumn
+2020-12-21,2021-01-02,2020,BB,weihnachten,holidAPI,christmas
+2020-12-21,2021-01-02,2020,BE,weihnachten,holidAPI,christmas
+2020-12-21,2021-01-09,2020,HE,weihnachten,holidAPI,christmas
+2020-12-21,2021-01-04,2020,HH,weihnachten,holidAPI,christmas
+2020-12-21,2021-01-02,2020,MV,weihnachten,holidAPI,christmas
+2020-12-21,2020-12-31,2020,RP,weihnachten,holidAPI,christmas
+2020-12-21,2021-01-06,2020,SH,weihnachten,holidAPI,christmas
+2020-12-21,2020-12-31,2020,SL,weihnachten,holidAPI,christmas
+2020-12-21,2021-01-05,2020,ST,weihnachten,holidAPI,christmas
+2020-12-23,2021-01-09,2020,BW,weihnachten,holidAPI,christmas
+2020-12-23,2021-01-09,2020,BY,weihnachten,holidAPI,christmas
+2020-12-23,2021-01-08,2020,HB,weihnachten,holidAPI,christmas
+2020-12-23,2021-01-08,2020,NI,weihnachten,holidAPI,christmas
+2020-12-23,2021-01-06,2020,NW,weihnachten,holidAPI,christmas
+2020-12-23,2021-01-02,2020,SN,weihnachten,holidAPI,christmas
+2021-01-29,2022-01-09,2021,HH,winter,holidAPI,winter
+2021-02-01,2021-02-06,2021,BB,winter,holidAPI,winter
+2021-02-01,2021-02-06,2021,BE,winter,holidAPI,winter
+2021-02-01,2021-02-02,2021,HB,winter,holidAPI,winter
+2021-02-01,2021-02-02,2021,NI,winter,holidAPI,winter
+2021-02-06,2021-02-18,2021,MV,winter,holidAPI,winter
+2021-02-08,2021-02-20,2021,SN,winter,holidAPI,winter
+2021-02-08,2021-02-13,2021,ST,winter,holidAPI,winter
+2021-02-08,2021-02-13,2021,TH,winter,holidAPI,winter
+2021-02-15,2021-02-19,2021,BY,ostern_fruehjahr,holidAPI,easter_spring
+2021-02-15,2021-02-19,2021,SL,winter,holidAPI,winter
+2021-02-19,2021-02-19,2021,MV,winter,holidAPI,winter
+2021-03-01,2021-03-12,2021,HH,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-09,2021,BB,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-10,2021,BE,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-10,2021,BY,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-10,2021,HB,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-07,2021,MV,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-09,2021,NI,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-10,2021,NW,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-06,2021,RP,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-07,2021,SL,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-03,2021,ST,ostern_fruehjahr,holidAPI,easter_spring
+2021-03-29,2021-04-10,2021,TH,ostern_fruehjahr,holidAPI,easter_spring
+2021-04-01,2021-04-01,2021,BW,ostern_fruehjahr,holidAPI,easter_spring
+2021-04-01,2021-04-16,2021,SH,ostern_fruehjahr,holidAPI,easter_spring
+2021-04-02,2021-04-10,2021,SN,ostern_fruehjahr,holidAPI,easter_spring
+2021-04-06,2021-04-10,2021,BW,ostern_fruehjahr,holidAPI,easter_spring
+2021-04-06,2021-04-16,2021,HE,ostern_fruehjahr,holidAPI,easter_spring
+2021-05-10,2021-05-14,2021,HH,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-10,2021-05-22,2021,ST,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-14,2021-05-14,2021,BE,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-14,2021-05-14,2021,HB,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-14,2021-05-14,2021,MV,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-14,2021-05-14,2021,NI,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-14,2021-05-15,2021,SH,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-14,2021-05-14,2021,SN,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-14,2021-05-14,2021,TH,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-21,2021-05-25,2021,MV,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-25,2021-06-05,2021,BW,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-25,2021-06-04,2021,BY,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-25,2021-05-25,2021,HB,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-25,2021-05-25,2021,NI,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-25,2021-05-25,2021,NW,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-25,2021-06-02,2021,RP,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-05-25,2021-05-28,2021,SL,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2021-06-21,2021-07-31,2021,MV,sommer,holidAPI,summer
+2021-06-21,2021-07-31,2021,SH,sommer,holidAPI,summer
+2021-06-24,2021-08-07,2021,BB,sommer,holidAPI,summer
+2021-06-24,2021-08-06,2021,BE,sommer,holidAPI,summer
+2021-06-24,2021-08-04,2021,HH,sommer,holidAPI,summer
+2021-07-05,2021-08-17,2021,NW,sommer,holidAPI,summer
+2021-07-19,2021-08-27,2021,HE,sommer,holidAPI,summer
+2021-07-19,2021-08-27,2021,RP,sommer,holidAPI,summer
+2021-07-19,2021-08-27,2021,SL,sommer,holidAPI,summer
+2021-07-22,2021-09-01,2021,HB,sommer,holidAPI,summer
+2021-07-22,2021-09-01,2021,NI,sommer,holidAPI,summer
+2021-07-22,2021-09-01,2021,ST,sommer,holidAPI,summer
+2021-07-26,2021-09-03,2021,SN,sommer,holidAPI,summer
+2021-07-26,2021-09-04,2021,TH,sommer,holidAPI,summer
+2021-07-29,2021-09-11,2021,BW,sommer,holidAPI,summer
+2021-07-30,2021-09-13,2021,BY,sommer,holidAPI,summer
+2021-10-02,2021-10-09,2021,MV,herbst,holidAPI,autumn
+2021-10-04,2021-10-15,2021,HH,herbst,holidAPI,autumn
+2021-10-04,2021-10-16,2021,SH,herbst,holidAPI,autumn
+2021-10-11,2021-10-23,2021,BB,herbst,holidAPI,autumn
+2021-10-11,2021-10-23,2021,BE,herbst,holidAPI,autumn
+2021-10-11,2021-10-23,2021,HE,herbst,holidAPI,autumn
+2021-10-11,2021-10-23,2021,NW,herbst,holidAPI,autumn
+2021-10-11,2021-10-22,2021,RP,herbst,holidAPI,autumn
+2021-10-18,2021-10-30,2021,HB,herbst,holidAPI,autumn
+2021-10-18,2021-10-29,2021,NI,herbst,holidAPI,autumn
+2021-10-18,2021-10-29,2021,SL,herbst,holidAPI,autumn
+2021-10-18,2021-10-30,2021,SN,herbst,holidAPI,autumn
+2021-10-25,2021-10-30,2021,ST,herbst,holidAPI,autumn
+2021-10-25,2021-11-06,2021,TH,herbst,holidAPI,autumn
+2021-10-31,2021-10-31,2021,BW,herbst,holidAPI,autumn
+2021-11-01,2021-11-02,2021,MV,herbst,holidAPI,autumn
+2021-11-02,2021-11-06,2021,BW,herbst,holidAPI,autumn
+2021-11-02,2021-11-05,2021,BY,herbst,holidAPI,autumn
+2021-12-22,2021-12-31,2021,MV,weihnachten,holidAPI,christmas
+2021-12-22,2022-01-08,2021,ST,weihnachten,holidAPI,christmas
+2021-12-23,2021-12-31,2021,BB,weihnachten,holidAPI,christmas
+2021-12-23,2022-01-08,2021,BW,weihnachten,holidAPI,christmas
+2021-12-23,2022-01-08,2021,HB,weihnachten,holidAPI,christmas
+2021-12-23,2022-01-08,2021,HE,weihnachten,holidAPI,christmas
+2021-12-23,2022-01-04,2021,HH,weihnachten,holidAPI,christmas
+2021-12-23,2022-01-07,2021,NI,weihnachten,holidAPI,christmas
+2021-12-23,2021-12-31,2021,RP,weihnachten,holidAPI,christmas
+2021-12-23,2022-01-08,2021,SH,weihnachten,holidAPI,christmas
+2021-12-23,2022-01-03,2021,SL,weihnachten,holidAPI,christmas
+2021-12-23,2022-01-01,2021,SN,weihnachten,holidAPI,christmas
+2021-12-23,2021-12-31,2021,TH,weihnachten,holidAPI,christmas
+2021-12-24,2021-12-31,2021,BE,weihnachten,holidAPI,christmas
+2021-12-24,2022-01-08,2021,BY,weihnachten,holidAPI,christmas
+2021-12-24,2022-01-08,2021,NW,weihnachten,holidAPI,christmas
+2022-01-28,2022-01-28,2022,HH,winter,holidAPI,winter
+2022-01-29,2022-02-05,2022,BE,winter,holidAPI,winter
+2022-01-31,2022-02-05,2022,BB,winter,holidAPI,winter
+2022-01-31,2022-02-01,2022,HB,winter,holidAPI,winter
+2022-01-31,2022-02-01,2022,NI,winter,holidAPI,winter
+2022-02-05,2022-02-17,2022,MV,winter,holidAPI,winter
+2022-02-12,2022-02-26,2022,SN,winter,holidAPI,winter
+2022-02-12,2022-02-19,2022,ST,winter,holidAPI,winter
+2022-02-12,2022-02-19,2022,TH,winter,holidAPI,winter
+2022-02-18,2022-02-18,2022,MV,winter,holidAPI,winter
+2022-02-21,2022-02-25,2022,RP,winter,holidAPI,winter
+2022-02-21,2022-03-01,2022,SL,winter,holidAPI,winter
+2022-02-28,2022-03-04,2022,BY,ostern_fruehjahr,holidAPI,easter_spring
+2022-03-07,2022-03-07,2022,BE,ostern_fruehjahr,holidAPI,easter_spring
+2022-03-07,2022-03-18,2022,HH,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-04,2022-04-19,2022,HB,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-04,2022-04-19,2022,NI,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-04,2022-04-16,2022,SH,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-11,2022-04-23,2022,BB,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-11,2022-04-23,2022,BE,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-11,2022-04-23,2022,BY,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-11,2022-04-23,2022,HE,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-11,2022-04-20,2022,MV,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-11,2022-04-23,2022,NW,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-11,2022-04-16,2022,ST,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-11,2022-04-23,2022,TH,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-13,2022-04-22,2022,RP,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-14,2022-04-14,2022,BW,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-14,2022-04-22,2022,SL,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-15,2022-04-23,2022,SN,ostern_fruehjahr,holidAPI,easter_spring
+2022-04-19,2022-04-23,2022,BW,ostern_fruehjahr,holidAPI,easter_spring
+2022-05-23,2022-05-27,2022,HH,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-05-23,2022-05-28,2022,ST,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-05-27,2022-05-27,2022,BE,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-05-27,2022-05-27,2022,HB,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-05-27,2022-05-27,2022,MV,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-05-27,2022-05-27,2022,NI,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-05-27,2022-05-28,2022,SH,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-05-27,2022-05-27,2022,SN,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-05-27,2022-05-27,2022,TH,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-06-03,2022-06-07,2022,MV,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-06-07,2022-06-07,2022,BE,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-06-07,2022-06-18,2022,BW,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-06-07,2022-06-18,2022,BY,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-06-07,2022-06-07,2022,HB,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-06-07,2022-06-07,2022,NI,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-06-07,2022-06-10,2022,SL,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2022-06-27,2022-08-09,2022,NW,sommer,holidAPI,summer
+2022-07-04,2022-08-13,2022,MV,sommer,holidAPI,summer
+2022-07-04,2022-08-13,2022,SH,sommer,holidAPI,summer
+2022-07-07,2022-08-20,2022,BB,sommer,holidAPI,summer
+2022-07-07,2022-08-19,2022,BE,sommer,holidAPI,summer
+2022-07-07,2022-08-17,2022,HH,sommer,holidAPI,summer
+2022-07-14,2022-08-24,2022,HB,sommer,holidAPI,summer
+2022-07-14,2022-08-24,2022,NI,sommer,holidAPI,summer
+2022-07-14,2022-08-24,2022,ST,sommer,holidAPI,summer
+2022-07-18,2022-08-26,2022,SN,sommer,holidAPI,summer
+2022-07-18,2022-08-27,2022,TH,sommer,holidAPI,summer
+2022-07-25,2022-09-02,2022,HE,sommer,holidAPI,summer
+2022-07-25,2022-09-02,2022,RP,sommer,holidAPI,summer
+2022-07-25,2022-09-02,2022,SL,sommer,holidAPI,summer
+2022-07-28,2022-09-10,2022,BW,sommer,holidAPI,summer
+2022-08-01,2022-09-12,2022,BY,sommer,holidAPI,summer
+2022-10-04,2022-10-15,2022,NW,herbst,holidAPI,autumn
+2022-10-10,2022-10-21,2022,HH,herbst,holidAPI,autumn
+2022-10-10,2022-10-14,2022,MV,herbst,holidAPI,autumn
+2022-10-10,2022-10-21,2022,SH,herbst,holidAPI,autumn
+2022-10-17,2022-10-29,2022,HB,herbst,holidAPI,autumn
+2022-10-17,2022-10-28,2022,NI,herbst,holidAPI,autumn
+2022-10-17,2022-10-31,2022,RP,herbst,holidAPI,autumn
+2022-10-17,2022-10-29,2022,SN,herbst,holidAPI,autumn
+2022-10-17,2022-10-29,2022,TH,herbst,holidAPI,autumn
+2022-10-24,2022-11-05,2022,BB,herbst,holidAPI,autumn
+2022-10-24,2022-11-05,2022,BE,herbst,holidAPI,autumn
+2022-10-24,2022-10-29,2022,HE,herbst,holidAPI,autumn
+2022-10-24,2022-11-04,2022,SL,herbst,holidAPI,autumn
+2022-10-24,2022-11-04,2022,ST,herbst,holidAPI,autumn
+2022-10-31,2022-10-31,2022,BW,herbst,holidAPI,autumn
+2022-10-31,2022-11-04,2022,BY,herbst,holidAPI,autumn
+2022-11-01,2022-11-02,2022,MV,herbst,holidAPI,autumn
+2022-11-02,2022-11-04,2022,BW,herbst,holidAPI,autumn
+2022-12-21,2023-01-07,2022,BW,weihnachten,holidAPI,christmas
+2022-12-21,2023-01-05,2022,ST,weihnachten,holidAPI,christmas
+2022-12-22,2023-01-03,2022,BB,weihnachten,holidAPI,christmas
+2022-12-22,2023-01-02,2022,BE,weihnachten,holidAPI,christmas
+2022-12-22,2023-01-07,2022,HE,weihnachten,holidAPI,christmas
+2022-12-22,2023-01-02,2022,MV,weihnachten,holidAPI,christmas
+2022-12-22,2023-01-04,2022,SL,weihnachten,holidAPI,christmas
+2022-12-22,2023-01-02,2022,SN,weihnachten,holidAPI,christmas
+2022-12-22,2023-01-03,2022,TH,weihnachten,holidAPI,christmas
+2022-12-23,2023-01-06,2022,HB,weihnachten,holidAPI,christmas
+2022-12-23,2023-01-06,2022,HH,weihnachten,holidAPI,christmas
+2022-12-23,2023-01-06,2022,NI,weihnachten,holidAPI,christmas
+2022-12-23,2023-01-06,2022,NW,weihnachten,holidAPI,christmas
+2022-12-23,2023-01-02,2022,RP,weihnachten,holidAPI,christmas
+2022-12-23,2023-01-07,2022,SH,weihnachten,holidAPI,christmas
+2022-12-24,2023-01-07,2022,BY,weihnachten,holidAPI,christmas
+2023-01-27,2023-01-27,2023,HH,winter,holidAPI,winter
+2023-01-30,2023-02-03,2023,BB,winter,holidAPI,winter
+2023-01-30,2023-02-04,2023,BE,winter,holidAPI,winter
+2023-01-30,2023-01-31,2023,HB,winter,holidAPI,winter
+2023-01-30,2023-01-31,2023,NI,winter,holidAPI,winter
+2023-02-06,2023-02-18,2023,MV,winter,holidAPI,winter
+2023-02-06,2023-02-11,2023,ST,winter,holidAPI,winter
+2023-02-13,2023-02-24,2023,SN,winter,holidAPI,winter
+2023-02-13,2023-02-17,2023,TH,winter,holidAPI,winter
+2023-02-20,2023-02-24,2023,BY,ostern_fruehjahr,holidAPI,easter_spring
+2023-02-20,2023-02-24,2023,SL,winter,holidAPI,winter
+2023-03-06,2023-03-17,2023,HH,ostern_fruehjahr,holidAPI,easter_spring
+2023-03-27,2023-04-11,2023,HB,ostern_fruehjahr,holidAPI,easter_spring
+2023-03-27,2023-04-11,2023,NI,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-03,2023-04-14,2023,BB,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-03,2023-04-14,2023,BE,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-03,2023-04-15,2023,BY,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-03,2023-04-22,2023,HE,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-03,2023-04-12,2023,MV,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-03,2023-04-15,2023,NW,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-03,2023-04-06,2023,RP,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-03,2023-04-12,2023,SL,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-03,2023-04-08,2023,ST,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-03,2023-04-15,2023,TH,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-06,2023-04-06,2023,BW,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-06,2023-04-22,2023,SH,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-07,2023-04-15,2023,SN,ostern_fruehjahr,holidAPI,easter_spring
+2023-04-11,2023-04-15,2023,BW,ostern_fruehjahr,holidAPI,easter_spring
+2023-05-15,2023-05-19,2023,HH,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-15,2023-05-19,2023,ST,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-19,2023-05-19,2023,HB,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-19,2023-05-19,2023,MV,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-19,2023-05-19,2023,NI,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-19,2023-05-20,2023,SH,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-19,2023-05-19,2023,SN,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-19,2023-05-19,2023,TH,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-26,2023-05-30,2023,MV,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-30,2023-05-30,2023,BE,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-30,2023-06-09,2023,BW,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-30,2023-06-09,2023,BY,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-30,2023-05-30,2023,HB,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-30,2023-05-30,2023,NI,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-30,2023-05-30,2023,NW,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-30,2023-06-07,2023,RP,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-05-30,2023-06-02,2023,SL,himmelfahrt_pfingsten,holidAPI,ascension_pentecost
+2023-06-22,2023-08-04,2023,NW,sommer,holidAPI,summer
+2023-07-06,2023-08-16,2023,HB,sommer,holidAPI,summer
+2023-07-06,2023-08-16,2023,NI,sommer,holidAPI,summer
+2023-07-06,2023-08-16,2023,ST,sommer,holidAPI,summer
+2023-07-10,2023-08-18,2023,SN,sommer,holidAPI,summer
+2023-07-10,2023-08-19,2023,TH,sommer,holidAPI,summer
+2023-07-13,2023-08-26,2023,BB,sommer,holidAPI,summer
+2023-07-13,2023-08-25,2023,BE,sommer,holidAPI,summer
+2023-07-13,2023-08-23,2023,HH,sommer,holidAPI,summer
+2023-07-17,2023-08-26,2023,MV,sommer,holidAPI,summer
+2023-07-17,2023-08-26,2023,SH,sommer,holidAPI,summer
+2023-07-24,2023-09-01,2023,HE,sommer,holidAPI,summer
+2023-07-24,2023-09-01,2023,RP,sommer,holidAPI,summer
+2023-07-24,2023-09-01,2023,SL,sommer,holidAPI,summer
+2023-07-27,2023-09-09,2023,BW,sommer,holidAPI,summer
+2023-07-31,2023-09-11,2023,BY,sommer,holidAPI,summer
+2023-10-02,2023-10-02,2023,HH,herbst,holidAPI,autumn
+2023-10-02,2023-10-14,2023,NW,herbst,holidAPI,autumn
+2023-10-02,2023-10-14,2023,SN,herbst,holidAPI,autumn
+2023-10-02,2023-10-14,2023,TH,herbst,holidAPI,autumn
+2023-10-09,2023-10-14,2023,MV,herbst,holidAPI,autumn
+2023-10-16,2023-10-30,2023,HB,herbst,holidAPI,autumn
+2023-10-16,2023-10-27,2023,HH,herbst,holidAPI,autumn
+2023-10-16,2023-10-30,2023,NI,herbst,holidAPI,autumn
+2023-10-16,2023-10-27,2023,RP,herbst,holidAPI,autumn
+2023-10-16,2023-10-27,2023,SH,herbst,holidAPI,autumn
+2023-10-16,2023-10-30,2023,ST,herbst,holidAPI,autumn
+2023-10-23,2023-11-04,2023,BB,herbst,holidAPI,autumn
+2023-10-23,2023-11-04,2023,BE,herbst,holidAPI,autumn
+2023-10-23,2023-10-28,2023,HE,herbst,holidAPI,autumn
+2023-10-23,2023-11-03,2023,SL,herbst,holidAPI,autumn
+2023-10-30,2023-11-03,2023,BW,herbst,holidAPI,autumn
+2023-10-30,2023-11-03,2023,BY,herbst,holidAPI,autumn
+2023-10-30,2023-11-01,2023,MV,herbst,holidAPI,autumn
+2023-10-30,2023-10-30,2023,SN,herbst,holidAPI,autumn
+2023-12-21,2024-01-03,2023,MV,weihnachten,holidAPI,christmas
+2023-12-21,2024-01-05,2023,NW,weihnachten,holidAPI,christmas
+2023-12-21,2024-01-02,2023,SL,weihnachten,holidAPI,christmas
+2023-12-21,2024-01-03,2023,ST,weihnachten,holidAPI,christmas
+2023-12-22,2024-01-05,2023,HH,weihnachten,holidAPI,christmas
+2023-12-22,2024-01-05,2023,TH,weihnachten,holidAPI,christmas
+2023-12-23,2024-01-05,2023,BB,weihnachten,holidAPI,christmas
+2023-12-23,2024-01-05,2023,BE,weihnachten,holidAPI,christmas
+2023-12-23,2024-01-05,2023,BW,weihnachten,holidAPI,christmas
+2023-12-23,2024-01-05,2023,BY,weihnachten,holidAPI,christmas
+2023-12-23,2024-01-05,2023,HB,weihnachten,holidAPI,christmas
+2023-12-23,2024-01-02,2023,SN,weihnachten,holidAPI,christmas
+2023-12-27,2024-01-13,2023,HE,weihnachten,holidAPI,christmas
+2023-12-27,2024-01-05,2023,NI,weihnachten,holidAPI,christmas
+2023-12-27,2024-01-05,2023,RP,weihnachten,holidAPI,christmas
+2023-12-27,2024-01-06,2023,SH,weihnachten,holidAPI,christmas
+2024-02-01,2024-02-02,2024,HB,winterferien,Deutsche Schulferien API,winter
+2024-02-01,2024-02-02,2024,NI,winterferien,Deutsche Schulferien API,winter
+2024-02-02,2024-02-02,2024,HH,winterferien,Deutsche Schulferien API,winter
+2024-02-05,2024-02-09,2024,BB,winterferien,Deutsche Schulferien API,winter
+2024-02-05,2024-02-10,2024,BE,winterferien,Deutsche Schulferien API,winter
+2024-02-05,2024-02-16,2024,MV,winterferien,Deutsche Schulferien API,winter
+2024-02-05,2024-02-10,2024,ST,winterferien,Deutsche Schulferien API,winter
+2024-02-12,2024-02-16,2024,BY,winterferien,Deutsche Schulferien API,winter
+2024-02-12,2024-02-16,2024,SL,winterferien,Deutsche Schulferien API,winter
+2024-02-12,2024-02-23,2024,SN,winterferien,Deutsche Schulferien API,winter
+2024-02-12,2024-02-16,2024,TH,winterferien,Deutsche Schulferien API,winter
+2024-03-18,2024-03-28,2024,HB,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-18,2024-03-28,2024,HH,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-18,2024-03-28,2024,NI,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-23,2024-04-05,2024,BW,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-25,2024-04-05,2024,BB,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-25,2024-04-05,2024,BE,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-25,2024-04-06,2024,BY,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-25,2024-04-13,2024,HE,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-25,2024-04-03,2024,MV,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-25,2024-04-06,2024,NW,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-25,2024-04-05,2024,SL,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-25,2024-03-30,2024,ST,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-25,2024-04-06,2024,TH,osterferien,Deutsche Schulferien API,easter_spring
+2024-03-28,2024-04-05,2024,SN,osterferien,Deutsche Schulferien API,easter_spring
+2024-04-02,2024-04-19,2024,SH,osterferien,Deutsche Schulferien API,easter_spring
+2024-05-10,2024-05-10,2024,BB,variabler_ferientag,Deutsche Schulferien API,variable
+2024-05-10,2024-05-10,2024,BE,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-10,2024-05-10,2024,HB,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-10,2024-05-10,2024,HH,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-10,2024-05-10,2024,MV,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-10,2024-05-10,2024,NI,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-10,2024-05-10,2024,SH,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-10,2024-05-10,2024,SN,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-10,2024-05-10,2024,TH,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-17,2024-05-21,2024,MV,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-18,2024-05-21,2024,SN,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-21,2024-05-31,2024,BW,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-21,2024-06-01,2024,BY,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-21,2024-05-21,2024,HB,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-21,2024-05-24,2024,HH,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-21,2024-05-21,2024,NI,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-21,2024-05-21,2024,NW,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-21,2024-05-29,2024,RP,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-21,2024-05-24,2024,SL,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-05-21,2024-05-24,2024,ST,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2024-06-20,2024-08-02,2024,SN,sommerferien,Deutsche Schulferien API,summer
+2024-06-20,2024-07-31,2024,TH,sommerferien,Deutsche Schulferien API,summer
+2024-06-24,2024-08-02,2024,HB,sommerferien,Deutsche Schulferien API,summer
+2024-06-24,2024-08-03,2024,NI,sommerferien,Deutsche Schulferien API,summer
+2024-06-24,2024-08-03,2024,ST,sommerferien,Deutsche Schulferien API,summer
+2024-07-08,2024-08-20,2024,NW,sommerferien,Deutsche Schulferien API,summer
+2024-07-15,2024-08-23,2024,HE,sommerferien,Deutsche Schulferien API,summer
+2024-07-15,2024-08-23,2024,RP,sommerferien,Deutsche Schulferien API,summer
+2024-07-15,2024-08-23,2024,SL,sommerferien,Deutsche Schulferien API,summer
+2024-07-18,2024-08-31,2024,BB,sommerferien,Deutsche Schulferien API,summer
+2024-07-18,2024-08-30,2024,BE,sommerferien,Deutsche Schulferien API,summer
+2024-07-18,2024-08-28,2024,HH,sommerferien,Deutsche Schulferien API,summer
+2024-07-22,2024-08-31,2024,MV,sommerferien,Deutsche Schulferien API,summer
+2024-07-22,2024-08-31,2024,SH,sommerferien,Deutsche Schulferien API,summer
+2024-07-25,2024-09-07,2024,BW,sommerferien,Deutsche Schulferien API,summer
+2024-07-29,2024-09-09,2024,BY,sommerferien,Deutsche Schulferien API,summer
+2024-09-30,2024-10-12,2024,ST,herbstferien,Deutsche Schulferien API,autumn
+2024-09-30,2024-10-12,2024,TH,herbstferien,Deutsche Schulferien API,autumn
+2024-10-04,2024-10-04,2024,BB,variabler_ferientag,Deutsche Schulferien API,variable
+2024-10-04,2024-10-04,2024,BE,herbstferien,Deutsche Schulferien API,autumn
+2024-10-04,2024-10-19,2024,HB,herbstferien,Deutsche Schulferien API,autumn
+2024-10-04,2024-10-04,2024,HH,herbstferien,Deutsche Schulferien API,autumn
+2024-10-04,2024-10-04,2024,MV,herbstferien,Deutsche Schulferien API,autumn
+2024-10-04,2024-10-19,2024,NI,herbstferien,Deutsche Schulferien API,autumn
+2024-10-04,2024-10-04,2024,SH,herbstferien,Deutsche Schulferien API,autumn
+2024-10-07,2024-10-19,2024,SN,herbstferien,Deutsche Schulferien API,autumn
+2024-10-14,2024-10-26,2024,NW,herbstferien,Deutsche Schulferien API,autumn
+2024-10-14,2024-10-25,2024,RP,herbstferien,Deutsche Schulferien API,autumn
+2024-10-14,2024-10-25,2024,SL,herbstferien,Deutsche Schulferien API,autumn
+2024-10-21,2024-11-02,2024,BB,herbstferien,Deutsche Schulferien API,autumn
+2024-10-21,2024-11-02,2024,BE,herbstferien,Deutsche Schulferien API,autumn
+2024-10-21,2024-11-01,2024,HH,herbstferien,Deutsche Schulferien API,autumn
+2024-10-21,2024-10-26,2024,MV,herbstferien,Deutsche Schulferien API,autumn
+2024-10-21,2024-11-01,2024,SH,herbstferien,Deutsche Schulferien API,autumn
+2024-10-28,2024-10-30,2024,BW,herbstferien,Deutsche Schulferien API,autumn
+2024-10-28,2024-10-31,2024,BY,herbstferien,Deutsche Schulferien API,autumn
+2024-10-31,2024-10-31,2024,BW,herbstferien,Deutsche Schulferien API,autumn
+2024-11-01,2024-11-01,2024,HB,herbstferien,Deutsche Schulferien API,autumn
+2024-11-01,2024-11-01,2024,MV,herbstferien,Deutsche Schulferien API,autumn
+2024-11-01,2024-11-01,2024,NI,herbstferien,Deutsche Schulferien API,autumn
+2024-11-01,2024-11-01,2024,ST,herbstferien,Deutsche Schulferien API,autumn
+2024-11-20,2024-11-20,2024,BY,herbstferien,Deutsche Schulferien API,autumn
+2024-12-19,2025-01-07,2024,SH,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-20,2025-01-03,2024,HH,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2024-12-31,2024,BB,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2024-12-31,2024,BE,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-04,2024,BW,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-03,2024,BY,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-04,2024,HB,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-06,2024,MV,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-04,2024,NI,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-06,2024,NW,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-08,2024,RP,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-03,2024,SL,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-03,2024,SN,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-04,2024,ST,weihnachtsferien,Deutsche Schulferien API,christmas
+2024-12-23,2025-01-03,2024,TH,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-01-27,2025-01-31,2025,ST,winterferien,Deutsche Schulferien API,winter
+2025-01-31,2025-01-31,2025,HH,winterferien,Deutsche Schulferien API,winter
+2025-02-03,2025-02-08,2025,BB,winterferien,Deutsche Schulferien API,winter
+2025-02-03,2025-02-08,2025,BE,winterferien,Deutsche Schulferien API,winter
+2025-02-03,2025-02-04,2025,HB,winterferien,Deutsche Schulferien API,winter
+2025-02-03,2025-02-14,2025,MV,winterferien,Deutsche Schulferien API,winter
+2025-02-03,2025-02-04,2025,NI,winterferien,Deutsche Schulferien API,winter
+2025-02-03,2025-02-08,2025,TH,winterferien,Deutsche Schulferien API,winter
+2025-02-17,2025-03-01,2025,SN,winterferien,Deutsche Schulferien API,winter
+2025-02-24,2025-03-04,2025,SL,winterferien,Deutsche Schulferien API,winter
+2025-03-03,2025-03-07,2025,BY,winterferien,Deutsche Schulferien API,winter
+2025-03-10,2025-03-21,2025,HH,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-07,2025-04-19,2025,HB,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-07,2025-04-21,2025,HE,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-07,2025-04-19,2025,NI,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-07,2025-04-19,2025,ST,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-07,2025-04-19,2025,TH,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-11,2025-04-25,2025,SH,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-14,2025-04-25,2025,BB,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-14,2025-04-25,2025,BE,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-14,2025-04-26,2025,BW,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-14,2025-04-25,2025,BY,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-14,2025-04-23,2025,MV,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-14,2025-04-26,2025,NW,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-14,2025-04-25,2025,RP,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-14,2025-04-25,2025,SL,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-18,2025-04-25,2025,SN,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-30,2025-04-30,2025,HB,osterferien,Deutsche Schulferien API,easter_spring
+2025-04-30,2025-04-30,2025,NI,osterferien,Deutsche Schulferien API,easter_spring
+2025-05-02,2025-05-02,2025,BB,variabler_ferientag,Deutsche Schulferien API,variable
+2025-05-02,2025-05-02,2025,BE,osterferien,Deutsche Schulferien API,easter_spring
+2025-05-02,2025-05-02,2025,HB,osterferien,Deutsche Schulferien API,easter_spring
+2025-05-02,2025-05-02,2025,HH,osterferien,Deutsche Schulferien API,easter_spring
+2025-05-02,2025-05-02,2025,NI,osterferien,Deutsche Schulferien API,easter_spring
+2025-05-26,2025-05-30,2025,HH,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-05-30,2025-05-30,2025,BB,variabler_ferientag,Deutsche Schulferien API,variable
+2025-05-30,2025-05-30,2025,BE,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-05-30,2025-05-30,2025,HB,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-05-30,2025-05-30,2025,MV,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-05-30,2025-05-30,2025,NI,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-05-30,2025-05-30,2025,SH,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-05-30,2025-05-30,2025,SN,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-05-30,2025-05-30,2025,ST,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-05-30,2025-05-30,2025,TH,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-06-06,2025-06-10,2025,MV,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-06-10,2025-06-10,2025,BB,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-06-10,2025-06-10,2025,BE,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-06-10,2025-06-20,2025,BW,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-06-10,2025-06-20,2025,BY,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-06-10,2025-06-10,2025,HB,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-06-10,2025-06-10,2025,NI,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-06-10,2025-06-10,2025,NW,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2025-06-28,2025-08-08,2025,SN,sommerferien,Deutsche Schulferien API,summer
+2025-06-28,2025-08-08,2025,ST,sommerferien,Deutsche Schulferien API,summer
+2025-06-28,2025-08-08,2025,TH,sommerferien,Deutsche Schulferien API,summer
+2025-07-03,2025-08-13,2025,HB,sommerferien,Deutsche Schulferien API,summer
+2025-07-03,2025-08-13,2025,NI,sommerferien,Deutsche Schulferien API,summer
+2025-07-07,2025-08-15,2025,HE,sommerferien,Deutsche Schulferien API,summer
+2025-07-07,2025-08-15,2025,RP,sommerferien,Deutsche Schulferien API,summer
+2025-07-07,2025-08-14,2025,SL,sommerferien,Deutsche Schulferien API,summer
+2025-07-14,2025-08-26,2025,NW,sommerferien,Deutsche Schulferien API,summer
+2025-07-24,2025-09-06,2025,BB,sommerferien,Deutsche Schulferien API,summer
+2025-07-24,2025-09-06,2025,BE,sommerferien,Deutsche Schulferien API,summer
+2025-07-24,2025-09-03,2025,HH,sommerferien,Deutsche Schulferien API,summer
+2025-07-28,2025-09-06,2025,MV,sommerferien,Deutsche Schulferien API,summer
+2025-07-28,2025-09-06,2025,SH,sommerferien,Deutsche Schulferien API,summer
+2025-07-31,2025-09-13,2025,BW,sommerferien,Deutsche Schulferien API,summer
+2025-08-01,2025-09-15,2025,BY,sommerferien,Deutsche Schulferien API,summer
+2025-10-02,2025-10-02,2025,MV,herbstferien,Deutsche Schulferien API,autumn
+2025-10-06,2025-10-18,2025,HE,herbstferien,Deutsche Schulferien API,autumn
+2025-10-06,2025-10-18,2025,SN,herbstferien,Deutsche Schulferien API,autumn
+2025-10-06,2025-10-18,2025,TH,herbstferien,Deutsche Schulferien API,autumn
+2025-10-13,2025-10-25,2025,HB,herbstferien,Deutsche Schulferien API,autumn
+2025-10-13,2025-10-25,2025,NI,herbstferien,Deutsche Schulferien API,autumn
+2025-10-13,2025-10-25,2025,NW,herbstferien,Deutsche Schulferien API,autumn
+2025-10-13,2025-10-24,2025,RP,herbstferien,Deutsche Schulferien API,autumn
+2025-10-13,2025-10-24,2025,SL,herbstferien,Deutsche Schulferien API,autumn
+2025-10-13,2025-10-25,2025,ST,herbstferien,Deutsche Schulferien API,autumn
+2025-10-20,2025-11-01,2025,BB,herbstferien,Deutsche Schulferien API,autumn
+2025-10-20,2025-11-01,2025,BE,herbstferien,Deutsche Schulferien API,autumn
+2025-10-20,2025-10-31,2025,HH,herbstferien,Deutsche Schulferien API,autumn
+2025-10-20,2025-10-25,2025,MV,herbstferien,Deutsche Schulferien API,autumn
+2025-10-20,2025-10-30,2025,SH,herbstferien,Deutsche Schulferien API,autumn
+2025-10-27,2025-10-30,2025,BW,herbstferien,Deutsche Schulferien API,autumn
+2025-10-31,2025-10-31,2025,BW,herbstferien,Deutsche Schulferien API,autumn
+2025-11-03,2025-11-07,2025,BY,herbstferien,Deutsche Schulferien API,autumn
+2025-11-03,2025-11-03,2025,MV,herbstferien,Deutsche Schulferien API,autumn
+2025-11-19,2025-11-19,2025,BY,herbstferien,Deutsche Schulferien API,autumn
+2025-12-17,2026-01-02,2025,HH,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-19,2026-01-06,2025,SH,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-02,2025,BB,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-02,2025,BE,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-05,2025,BW,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-05,2025,BY,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-05,2025,HB,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-10,2025,HE,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-05,2025,MV,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-05,2025,NI,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-06,2025,NW,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-07,2025,RP,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-02,2025,SL,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-02,2025,SN,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-05,2025,ST,weihnachtsferien,Deutsche Schulferien API,christmas
+2025-12-22,2026-01-03,2025,TH,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-01-30,2026-01-30,2026,HH,winterferien,Deutsche Schulferien API,winter
+2026-01-31,2026-02-06,2026,ST,winterferien,Deutsche Schulferien API,winter
+2026-02-02,2026-02-07,2026,BB,winterferien,Deutsche Schulferien API,winter
+2026-02-02,2026-02-07,2026,BE,winterferien,Deutsche Schulferien API,winter
+2026-02-02,2026-02-03,2026,HB,winterferien,Deutsche Schulferien API,winter
+2026-02-02,2026-02-03,2026,NI,winterferien,Deutsche Schulferien API,winter
+2026-02-09,2026-02-20,2026,MV,winterferien,Deutsche Schulferien API,winter
+2026-02-09,2026-02-21,2026,SN,winterferien,Deutsche Schulferien API,winter
+2026-02-16,2026-02-20,2026,BY,winterferien,Deutsche Schulferien API,winter
+2026-02-16,2026-02-20,2026,SL,winterferien,Deutsche Schulferien API,winter
+2026-02-16,2026-02-21,2026,TH,winterferien,Deutsche Schulferien API,winter
+2026-03-02,2026-03-13,2026,HH,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-23,2026-04-07,2026,HB,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-23,2026-04-07,2026,NI,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-26,2026-04-10,2026,SH,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-30,2026-04-10,2026,BB,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-30,2026-04-10,2026,BE,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-30,2026-04-11,2026,BW,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-30,2026-04-10,2026,BY,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-30,2026-04-10,2026,HE,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-30,2026-04-08,2026,MV,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-30,2026-04-11,2026,NW,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-30,2026-04-10,2026,RP,osterferien,Deutsche Schulferien API,easter_spring
+2026-03-30,2026-04-04,2026,ST,osterferien,Deutsche Schulferien API,easter_spring
+2026-04-03,2026-04-10,2026,SN,osterferien,Deutsche Schulferien API,easter_spring
+2026-04-07,2026-04-17,2026,SL,osterferien,Deutsche Schulferien API,easter_spring
+2026-04-07,2026-04-17,2026,TH,osterferien,Deutsche Schulferien API,easter_spring
+2026-05-11,2026-05-15,2026,HH,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-15,2026-05-15,2026,BB,variabler_ferientag,Deutsche Schulferien API,variable
+2026-05-15,2026-05-15,2026,BE,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-15,2026-05-15,2026,HB,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-15,2026-05-15,2026,MV,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-15,2026-05-15,2026,NI,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-15,2026-05-15,2026,SH,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-15,2026-05-15,2026,SN,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-15,2026-05-15,2026,TH,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-22,2026-05-26,2026,MV,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-26,2026-05-26,2026,BB,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-26,2026-05-26,2026,BE,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-26,2026-06-05,2026,BW,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-26,2026-06-05,2026,BY,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-26,2026-05-26,2026,HB,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-26,2026-05-26,2026,NI,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-26,2026-05-26,2026,NW,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-05-26,2026-05-29,2026,ST,pfingstferien,Deutsche Schulferien API,ascension_pentecost
+2026-06-29,2026-08-07,2026,HE,sommerferien,Deutsche Schulferien API,summer
+2026-06-29,2026-08-07,2026,RP,sommerferien,Deutsche Schulferien API,summer
+2026-06-29,2026-08-07,2026,SL,sommerferien,Deutsche Schulferien API,summer
+2026-07-02,2026-08-12,2026,HB,sommerferien,Deutsche Schulferien API,summer
+2026-07-02,2026-08-12,2026,NI,sommerferien,Deutsche Schulferien API,summer
+2026-07-04,2026-08-15,2026,SH,sommerferien,Deutsche Schulferien API,summer
+2026-07-04,2026-08-14,2026,SN,sommerferien,Deutsche Schulferien API,summer
+2026-07-04,2026-08-14,2026,ST,sommerferien,Deutsche Schulferien API,summer
+2026-07-04,2026-08-14,2026,TH,sommerferien,Deutsche Schulferien API,summer
+2026-07-09,2026-08-22,2026,BB,sommerferien,Deutsche Schulferien API,summer
+2026-07-09,2026-08-22,2026,BE,sommerferien,Deutsche Schulferien API,summer
+2026-07-09,2026-08-19,2026,HH,sommerferien,Deutsche Schulferien API,summer
+2026-07-13,2026-08-22,2026,MV,sommerferien,Deutsche Schulferien API,summer
+2026-07-20,2026-09-01,2026,NW,sommerferien,Deutsche Schulferien API,summer
+2026-07-30,2026-09-12,2026,BW,sommerferien,Deutsche Schulferien API,summer
+2026-08-03,2026-09-14,2026,BY,sommerferien,Deutsche Schulferien API,summer
+2026-10-05,2026-10-17,2026,HE,herbstferien,Deutsche Schulferien API,autumn
+2026-10-05,2026-10-16,2026,RP,herbstferien,Deutsche Schulferien API,autumn
+2026-10-05,2026-10-16,2026,SL,herbstferien,Deutsche Schulferien API,autumn
+2026-10-12,2026-10-24,2026,HB,herbstferien,Deutsche Schulferien API,autumn
+2026-10-12,2026-10-24,2026,NI,herbstferien,Deutsche Schulferien API,autumn
+2026-10-12,2026-10-24,2026,SH,herbstferien,Deutsche Schulferien API,autumn
+2026-10-12,2026-10-24,2026,SN,herbstferien,Deutsche Schulferien API,autumn
+2026-10-12,2026-10-24,2026,TH,herbstferien,Deutsche Schulferien API,autumn
+2026-10-17,2026-10-31,2026,NW,herbstferien,Deutsche Schulferien API,autumn
+2026-10-19,2026-10-30,2026,BB,herbstferien,Deutsche Schulferien API,autumn
+2026-10-19,2026-10-31,2026,BE,herbstferien,Deutsche Schulferien API,autumn
+2026-10-19,2026-10-30,2026,HH,herbstferien,Deutsche Schulferien API,autumn
+2026-10-19,2026-10-24,2026,MV,herbstferien,Deutsche Schulferien API,autumn
+2026-10-19,2026-10-30,2026,ST,herbstferien,Deutsche Schulferien API,autumn
+2026-10-26,2026-10-30,2026,BW,herbstferien,Deutsche Schulferien API,autumn
+2026-10-31,2026-10-31,2026,BW,herbstferien,Deutsche Schulferien API,autumn
+2026-11-02,2026-11-06,2026,BY,herbstferien,Deutsche Schulferien API,autumn
+2026-11-18,2026-11-18,2026,BY,herbstferien,Deutsche Schulferien API,autumn
+2026-11-26,2026-11-27,2026,MV,herbstferien,Deutsche Schulferien API,autumn
+2026-12-19,2027-01-02,2026,MV,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-21,2027-01-01,2026,HH,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-21,2027-01-06,2026,SH,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-21,2026-12-31,2026,SL,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-21,2027-01-02,2026,ST,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-23,2027-01-02,2026,BB,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-23,2027-01-02,2026,BE,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-23,2027-01-09,2026,BW,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-23,2027-01-09,2026,HB,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-23,2027-01-12,2026,HE,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-23,2027-01-09,2026,NI,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-23,2027-01-06,2026,NW,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-23,2027-01-08,2026,RP,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-23,2027-01-02,2026,SN,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-23,2027-01-02,2026,TH,weihnachtsferien,Deutsche Schulferien API,christmas
+2026-12-24,2027-01-08,2026,BY,weihnachtsferien,Deutsche Schulferien API,christmas

@@ -1,0 +1,11 @@
+Model Experiment,MAE,RMSE,MSE,MAPE (%),WAPE (%)
+"SVR (Recursive, Expanding)",441.36,948.58,899809.11,210.81,95.41
+"XGBoost (Recursive, Expanding)",487.72,840.11,705791.94,717.06,105.43
+"LightGBM (Recursive, Expanding)",493.51,859.42,738609.73,734.01,106.68
+"LightGBM (Recursive, Sliding)",493.51,859.42,738609.73,734.01,106.68
+"LightGBM (Direct, Expanding)",495.83,859.88,739390.47,758.08,107.18
+"Random Forest (Recursive, Expanding)",496.22,858.89,737696.41,740.12,107.27
+"LightGBM (No Weather Exog, Calendar Only)",496.55,860.88,741117.17,795.48,107.34
+"XGBoost (Direct, Expanding)",535.15,890.74,793415.01,817.59,115.68
+"LSTM (One-step prequential, 28-observation lookback)",693.41,1030.51,1061949.62,718.73,101.59
+"RNN (One-step prequential, 28-observation lookback)",713.44,1030.73,1062403.50,785.64,104.53
