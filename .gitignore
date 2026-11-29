@@ -8,8 +8,12 @@ __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
 .codex-finalizer/
-
+.docx
+.pptx
 # Intermediate build products and visual QA renders
+deliverables
+deliverables/assets
+
 deliverables/.build/
 
 # Superseded or duplicate deliverables; keep the final versions below
@@ -21,3 +25,6 @@ deliverables/BBQ_Forecasting_Presenter_Script_Complete.docx
 deliverables/BBQ_Forecasting_Report.docx
 deliverables/BBQ_Project_Team_Briefing.docx
 deliverables/assets/grill_cover.png
+
+
+
